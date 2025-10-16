@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - Ypetro</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('https://www.opovo.com.br/_midias/jpg/2022/10/14/ypetro_divulgacao_329034070856-19957736.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.45);
+      z-index: 0;
+    }
+
+    .login-container {
+      background: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+      width: 300px;
+      max-width: 90%;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #2b2b2b;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    button {
+      width: 100%;
+      padding: 12px 10px;
+      margin: 10px 0;
+      border-radius: 4px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #2c7a4c;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #256c42;
+    }
+
+    .logo {
+      position: fixed;
+      bottom: -80px;
+      left: -130px;
+      width: 500px;
+      opacity: 1;
+      z-index: 2;
+    }
+
+    /* Responsividade */
+    @media (max-width: 480px) {
+      body {
+        align-items: flex-start;
+        padding-top: 40px;
+      }
+
+      .login-container {
+        width: 90%;
+        padding: 20px;
+      }
+
+      input[type="text"],
+      input[type="password"],
+      button {
+        font-size: 14px;
+        padding: 10px 8px;
+        margin: 8px 0;
+      }
+
+      .logo {
+        width: 300px;
+        bottom: -50px;
+        left: -80px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay"></div>
+
+  <div class="login-container">
+    <h2>Login Ypetro</h2>
+    <form>
+      <input type="text" placeholder="Usuário" required />
+      <input type="password" placeholder="Senha" required />
+      <button type="submit">Entrar</button>
+    </form>
+  </div>
+
+  <img class="logo" src="Ypetro-1-removebg-preview.png" alt="Logo Ypetro" />
+
+</body>
+</html>
